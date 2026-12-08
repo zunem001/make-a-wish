@@ -1,0 +1,21 @@
+{
+  "id":"GlassJar",
+  "title":"The Sound She Let Go",
+  "fps":30,
+  "width":1080,
+  "height":1920,
+  "look":"midnight",
+  "audio":"glass-jar/master.flac",
+  "audioVariants":{"pro":"glass-jar/pro-master.flac"},
+  "shots":[
+    {"id":"jar","place":"dock","camera":{"anchor":"listen","zoom":1.94,"endZoom":2.09},"visible":["jar"],"keyRatio":0.55,"assets":[{"id":"nell","forms":["listening"]},{"id":"jar","forms":["warm"]}],"note":"Nell holds a jar to her ear. Something glows in the glass."},
+    {"id":"pier","place":"dock","camera":{"anchor":"wide","to":"trackTo","zoom":1.02,"endZoom":1.13},"keyRatio":0.63,"assets":[{"id":"nell","forms":["walking"]},{"id":"jar","forms":["warm"]}],"note":"She walks down the pier with the glow beside her face."},
+    {"id":"rule","place":"dock","camera":{"anchor":"jar","zoom":2.6,"endZoom":2.38},"visible":["jar"],"keyRatio":0.66,"assets":[{"id":"jar","forms":["warm"]}],"note":"Waves send one pulse of amber into the jar."},
+    {"id":"dark","place":"bay","camera":{"anchor":"wide","to":"course","zoom":1,"endZoom":1.12},"keyRatio":0.3,"visible":["vessel"],"assets":[{"id":"boat","forms":["running"]}],"note":"A boat lines up with the rocks as the lighthouse beam cuts out."},
+    {"id":"bell","place":"below","look":"blueprint","camera":{"anchor":"bell","zoom":1.32,"endZoom":1.62},"visible":["bell"],"keyRatio":0.58,"assets":[{"id":"bell","forms":["sunken"]}],"note":"The lost bell is still below the harbor, caught in the blue sediment."},
+    {"id":"cost","place":"dock","camera":{"anchor":"hand","zoom":1.62,"endZoom":1.9},"visible":["hand"],"keyRatio":0.68,"assets":[{"id":"nell","forms":["holding"]},{"id":"jar","forms":["warm"]}],"note":"Nell brings her free hand to the jar and pauses."},
+    {"id":"open","place":"dock","camera":{"anchor":"release","zoom":2.18,"endZoom":2.37},"visible":["hand"],"keyRatio":0.67,"assets":[{"id":"nell","forms":["decided"]},{"id":"jar","forms":["opening"]}],"note":"The cap lifts and the amber light travels away over the rail."},
+    {"id":"turn","place":"bay","camera":{"anchor":"course","zoom":1.17,"endZoom":1.02},"visible":["vessel","rock"],"keyRatio":0.68,"assets":[{"id":"boat","forms":["running","turned"]}],"note":"A ring rolls through the water. The bow swings toward the pier."},
+    {"id":"dawn","place":"dock","look":"paper","camera":{"anchor":"dawn","zoom":1.22,"endZoom":1.39},"visible":["child","jar"],"keyRatio":0.85,"assets":[{"id":"nell","forms":["relieved"]},{"id":"child","forms":["laughing"]},{"id":"jar","forms":["empty","lit"]}],"note":"A laughing child leans into the open jar. The glass catches a new light."}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "make-a-wish-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frame-based video studio for the Make a Wish agent skill",
+  "scripts": {
+    "studio": "remotion studio src/scene-index.tsx --port 3430",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.530",
+    "@remotion/cli": "4.0.530",
+    "@remotion/renderer": "4.0.530",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.530"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "typescript": "5.8.2"
+  }
+}

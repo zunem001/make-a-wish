@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make a Wish"
+  short_description: "Direct and finish an original video from a brief"
+  default_prompt: "Use $makeit to make an original video from my brief."

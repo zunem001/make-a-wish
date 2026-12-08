@@ -1,0 +1,112 @@
+{
+  "title": "The Sound She Let Go",
+  "profile": "hypothetical",
+  "fps": 30,
+  "question": "Will Nell keep the sound of her father when a stranger needs the same jar?",
+  "rule": "The sea can return one lost sound at a time through the jar. To call back a new sound, Nell must let the first one go.",
+  "premise": "Nell wants one more night with her father's laugh, but the only sound that can guide a boat through the fog is a bell she has to trade it for.",
+  "openingImage": "A warm spark trembles inside a glass jar as Nell puts her ear to it.",
+  "payoffImage": "A child on the safe boat's pier laughs into the open jar, and it lights from the inside again.",
+  "leadMs": 110,
+  "tailMs": 1600,
+  "beats": [
+    {
+      "id": "jar",
+      "role": "hook",
+      "link": "start",
+      "line": "Her father's laugh came back in a glass jar.",
+      "opens": "How did a laugh end up in the jar?",
+      "picture": "Warm gold flickers in the glass at the edge of frame.",
+      "read": "A private discovery, with a lift on glass jar.",
+      "speed": 0.85,
+      "pauseMs": 180
+    },
+    {
+      "id": "pier",
+      "role": "setup",
+      "link": "because",
+      "line": "Nell held it to her ear all the way down the pier.",
+      "opens": "Why is she walking out so late?",
+      "picture": "Nell walks toward the lighthouse, the glow moving with her.",
+      "read": "Stay close and gentle, with a touch of warmth on her name.",
+      "speed": 0.93,
+      "pauseMs": 130
+    },
+    {
+      "id": "rule",
+      "role": "setup",
+      "link": "because",
+      "line": "The sea could give back any sound it had swallowed. One at a time.",
+      "opens": "What could make her trade the laugh?",
+      "picture": "A single amber ripple draws a ring in the jar.",
+      "read": "Give the short second sentence room.",
+      "speed": 0.91,
+      "pauseMs": 180
+    },
+    {
+      "id": "dark",
+      "role": "problem",
+      "link": "but",
+      "line": "Then the lighthouse went dark. A boat was coming straight for the rocks.",
+      "opens": "How will the boat find the channel?",
+      "picture": "The lighthouse beam disappears; the boat keeps moving.",
+      "read": "Lift the pace slightly on the boat line. No shout.",
+      "speed": 0.95,
+      "pauseMs": 180
+    },
+    {
+      "id": "bell",
+      "role": "escalation",
+      "link": "because",
+      "line": "The warning bell had sunk years ago. Nell knew the sea still had it.",
+      "opens": "Can she bring it back in time?",
+      "picture": "A buried brass bell is outlined in the deep.",
+      "read": "Weight on bell and still. Make the last word a possibility.",
+      "speed": 0.93,
+      "pauseMs": 150
+    },
+    {
+      "id": "cost",
+      "role": "turn",
+      "link": "but",
+      "line": "To call it back, she'd have to give the laugh to the sea.",
+      "opens": "Will she open the lid?",
+      "picture": "Nell's hand closes on the lid, with the boat in the distance.",
+      "read": "Slow on give the laugh. Keep the delivery spare.",
+      "speed": 0.87,
+      "pauseMs": 460
+    },
+    {
+      "id": "open",
+      "role": "choice",
+      "link": "so",
+      "line": "She took the lid off.",
+      "opens": "What sound comes back?",
+      "picture": "The amber thread goes out over the rail and fades.",
+      "read": "Five simple words, then let the score fall away.",
+      "speed": 0.81,
+      "pauseMs": 730
+    },
+    {
+      "id": "turn",
+      "role": "reveal",
+      "link": "so",
+      "line": "The bell rang once. The boat turned.",
+      "opens": "What does she do with the empty jar?",
+      "picture": "A soft ring crosses the bay as the boat steers away from the rocks.",
+      "read": "Two distinct actions, give the full stop a beat.",
+      "speed": 0.84,
+      "pauseMs": 400
+    },
+    {
+      "id": "dawn",
+      "role": "closing",
+      "link": "so",
+      "line": "By dawn, her jar was empty. On the dock, a little boy was laughing into it.",
+      "picture": "A new gold light sits in the glass. Nell smiles without reaching for the lid.",
+      "read": "Leave room for the second image. Lift the last words very gently.",
+      "speed": 0.85,
+      "pauseMs": 190
+    }
+  ]
+}

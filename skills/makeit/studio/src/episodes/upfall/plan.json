@@ -1,0 +1,26 @@
+{
+  "id": "Upfall",
+  "title": "Upfall",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": "observatory",
+  "audio": "upfall/score.flac",
+  "shots": [
+    {"id":"first-drop","place":"station","frames":73,"key":41,"camera":{"anchor":"puddle","to":"actor","zoom":3.35,"endZoom":1.95},"needs":["puddle"],"note":"A puddle bulges. One drop floats up.","caption":"What if\nrain fell up?"},
+    {"id":"rain-rises","place":"station","frames":98,"key":46,"camera":{"anchor":"wide","to":"rail","zoom":1,"endZoom":1.13},"needs":["actor","puddle"],"note":"The gate attendant watches the rain reverse."},
+    {"id":"dry-tree","place":"garden","frames":72,"key":35,"camera":{"anchor":"tree","zoom":1.23,"endZoom":1.47},"needs":["tree","leaf"],"note":"Inside the glasshouse, the last tree is dry."},
+    {"id":"open-gate","place":"station","frames":88,"key":53,"camera":{"anchor":"grip","zoom":1.82,"endZoom":1.99},"needs":["lever","actor"],"visible":["lever","actor"],"note":"The attendant opens the pipe to divert the rising water."},
+    {"id":"water-route","place":"flow","frames":75,"key":50,"camera":{"anchor":"wide"},"look":"blueprint","needs":["inlet","outlet"],"note":"A cutaway traces the water rising through the valve and into the glasshouse."},
+    {"id":"bloom","place":"garden","frames":113,"key":103,"camera":{"anchor":"tree","to":"wide","zoom":1.08,"endZoom":1.11},"needs":["inlet","tree","leaf"],"note":"The water threads through the glasshouse, and the tree opens its leaves."},
+    {"id":"last-drop","place":"garden","frames":81,"key":48,"camera":{"anchor":"leafClose","zoom":2.03,"endZoom":2.28},"needs":["leaf"],"visible":["leaf"],"note":"One bead lifts from a fresh leaf, echoing the opening."}
+  ],
+  "captions": [
+    {"from":0,"to":73,"text":"[A drop lifts out of a puddle.]"},
+    {"from":73,"to":171,"text":"[Rain rushes upward.]"},
+    {"from":243,"to":331,"text":"[The floodgate clicks open.]"},
+    {"from":331,"to":406,"text":"[Water surges up the pipe.]"},
+    {"from":406,"to":519,"text":"[Water flows into the glasshouse.]"},
+    {"from":519,"to":600,"text":"[One drop lifts from a leaf.]"}
+  ]
+}

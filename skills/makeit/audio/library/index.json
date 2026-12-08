@@ -1,0 +1,46 @@
+{
+  "wood-step": {
+    "file": "kenney/footstep_wood_002.ogg",
+    "sha256": "9ff095b05cee5eec40b081defe3f0eef7232bb16d4865ce03b9f6dbab875cfdd",
+    "syncSample": 18
+  },
+  "wood-tap": {
+    "file": "kenney/impact_wood_light_003.ogg",
+    "sha256": "cdfbe8af2fe7ff9ee28f337a0a989deee0f327620da456c8413644880e9d0004",
+    "syncSample": 5
+  },
+  "glass-contact": {
+    "file": "kenney/impact_glass_light_001.ogg",
+    "sha256": "05e513fbd42829060eb37855f8c3866722ec5c39a8937c9bfde518cc609effa2",
+    "syncSample": 2
+  },
+  "metal-click": {
+    "file": "kenney/impact_metal_light_003.ogg",
+    "sha256": "92d5db6bfc672d9dc1b4f390b2900504f013187fa36335472554fafefa9050b1",
+    "syncSample": 2
+  },
+  "night-surf": {
+    "recipe": "surf",
+    "seconds": 4,
+    "seed": 40702,
+    "syncSample": 0
+  },
+  "memory-shimmer": {
+    "recipe": "spark",
+    "seconds": 0.96,
+    "seed": 68,
+    "syncSample": 0
+  },
+  "harbor-bell": {
+    "recipe": "bell",
+    "seconds": 3.9,
+    "seed": 421,
+    "syncSample": 0
+  },
+  "quiet-lift": {
+    "recipe": "lift",
+    "seconds": 0.8,
+    "seed": 231,
+    "syncSample": 21120
+  }
+}

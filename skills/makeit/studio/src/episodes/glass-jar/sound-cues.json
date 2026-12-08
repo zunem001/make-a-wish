@@ -1,0 +1,16 @@
+{
+  "cues": [
+    {"id":"opening-surf","asset":"night-surf","frame":0,"seed":40702,"seconds":33.24,"gainDb":-15.5,"note":"Low swells under the pier for the full scene clock."},
+    {"id":"memory-in-glass","asset":"memory-shimmer","shot":"jar","offset":18,"root":628,"seed":68,"gainDb":-22,"pan":0.14,"note":"The jar's light pulses as the opening line establishes it."},
+    {"id":"plank-one","asset":"wood-step","shot":"pier","offset":10,"gainDb":-21,"pan":-0.18,"note":"First readable shoe contact in the walk cycle."},
+    {"id":"plank-two","asset":"wood-tap","shot":"pier","offset":22,"gainDb":-25,"pan":-0.12,"note":"A softer answer step behind the narration."},
+    {"id":"plank-three","asset":"wood-step","shot":"pier","offset":35,"gainDb":-22,"pan":-0.05,"note":"Shoe lands under the forward move."},
+    {"id":"plank-four","asset":"wood-tap","shot":"pier","offset":53,"gainDb":-24.5,"pan":0.03,"note":"Quieter last contact before the cutaway."},
+    {"id":"rule-memory","asset":"memory-shimmer","shot":"rule","offset":77,"root":470,"seed":883,"gainDb":-24,"pan":0.09,"note":"The light pulses on the one-sound rule."},
+    {"id":"light-dies","asset":"metal-click","shot":"dark","offset":40,"gainDb":-26,"pan":-0.34,"note":"A small contact as the lighthouse beam reaches black."},
+    {"id":"lid-loosens","asset":"glass-contact","shot":"open","offset":24,"gainDb":-19,"pan":0.13,"note":"The lid first separates visibly from the lip of the jar."},
+    {"id":"memory-leaves","asset":"quiet-lift","shot":"open","offset":45,"gainDb":-13,"seed":231,"pan":0.18,"note":"The amber thread peaks as it clears the jar."},
+    {"id":"harbor-bell","asset":"harbor-bell","shot":"turn","offset":37,"gainDb":-18.5,"root":182,"seed":421,"pan":-0.18,"note":"The first ripple at the verified gap between the spoken sentences."},
+    {"id":"new-memory","asset":"memory-shimmer","shot":"dawn","offset":151,"root":691,"seed":622,"gainDb":-24.8,"pan":0.16,"note":"The open jar catches a new light on the final image."}
+  ]
+}

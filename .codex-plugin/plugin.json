@@ -1,0 +1,11 @@
+{
+  "name": "make-a-wish",
+  "version": "1.0.0",
+  "description": "Make an original, editable video from a creative brief.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Make a Wish",
+    "shortDescription": "Direct and finish an original video",
+    "longDescription": "Take a brief through story, design, motion, voice, sound and a checked video master. Includes editable SVG, local media layers and three original demo films."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "MidnightReturn",
+  "title": "The Midnight Return",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": "midnight",
+  "audio": "midnight-return/score.flac",
+  "shots": [
+    {"id":"wake","place":"exterior","frames":74,"key":45,"camera":{"anchor":"waking","zoom":1.55,"endZoom":1.78},"visible":["step"],"caption":"What if books\nwalked home?","titlePosition":"bottom","assets":[{"id":"folio","forms":["asleep","offered","walking"]}],"note":"At midnight Folio's shoes unfold onto the return steps."},
+    {"id":"run","place":"exterior","frames":96,"key":51,"camera":{"anchor":"runFrom","to":"runTo","zoom":1,"endZoom":1.22},"assets":[{"id":"folio","forms":["walking"]}],"note":"Folio scampers toward the night returns slot."},
+    {"id":"token","place":"exterior","frames":100,"key":53,"camera":{"anchor":"latchWide","zoom":1.62,"endZoom":1.88},"visible":["slot","arrival"],"assets":[{"id":"folio","forms":["offered"]},{"id":"return-token","forms":["carried","read"]}],"note":"Folio fits the brass crescent token to the round reader and the slot lights up."},
+    {"id":"meet","place":"archive","frames":75,"key":44,"camera":{"anchor":"wide","zoom":1.04,"endZoom":1.19},"visible":["book","keeper"],"assets":[{"id":"folio","forms":["walking","offered"]},{"id":"keeper","forms":["watching"]}],"note":"Under the lantern Folio stops at the desk. A moth keeper unfolds from the shadows."},
+    {"id":"stamp","place":"archive","frames":115,"key":53,"camera":{"anchor":"stamp","zoom":1.44,"endZoom":1.63},"visible":["stamp","book"],"assets":[{"id":"folio","forms":["offered","verified"]},{"id":"keeper","forms":["stamping"]},{"id":"moon-stamp","forms":["ready","pressed"]}],"note":"The Moth Keeper presses a crescent stamp into Folio's cover."},
+    {"id":"home","place":"shelf","frames":80,"key":62,"camera":{"anchor":"shelf","zoom":1.3,"endZoom":1.53},"visible":["opening"],"assets":[{"id":"folio","forms":["returning","returned"]}],"note":"Folio fits into the last space on the shelf and folds away its shoes."}
+  ],
+  "captions": [
+    {"from":14,"to":73,"text":"[A clock strikes. Tiny shoes click open.]"},
+    {"from":81,"to":163,"text":"[Quick footsteps on stone]"},
+    {"from":220,"to":267,"text":"[A token chimes and the return slot slides open.]"},
+    {"from":288,"to":340,"text":"[Wings rustle under the lantern.]"},
+    {"from":395,"to":454,"text":"[The stamp lands with a soft thud.]"},
+    {"from":511,"to":540,"text":"[Folio settles back onto the shelf.]"}
+  ]
+}
